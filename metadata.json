@@ -1,0 +1,6 @@
+{
+  "name": "Propily: AI Operating System for Estate & Letting Agencies",
+  "description": "Enterprise PropTech CRM combining a 24/7 AI receptionist, 100-point live lead scoring, Trinity internal AI agent, automated lettings finance, and dedicated landlord and tenant portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+{
+  "/about/page": "app/about/page.js",
+  "/ai-receptionist/page": "app/ai-receptionist/page.js",
+  "/automated-finance/page": "app/automated-finance/page.js",
+  "/intelligent-lead-capture/page": "app/intelligent-lead-capture/page.js",
+  "/lettings-compliance/page": "app/lettings-compliance/page.js",
+  "/page": "app/page.js",
+  "/reporting-market-insights/page": "app/reporting-market-insights/page.js",
+  "/trinity-ai/page": "app/trinity-ai/page.js",
+  "/two-way-portals/page": "app/two-way-portals/page.js",
+  "/viewing-coordination/page": "app/viewing-coordination/page.js"
+}

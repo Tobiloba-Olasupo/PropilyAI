@@ -1,0 +1,353 @@
+Propily Homepage Copy and SEO Strategy
+24 Nov 2026
+Read first
+Five of the 15 supplied keywords target the wrong buyer, and eight product claims need confirming before this copy goes live. Everything else below is ready to drop into the build.
+The keyword list mixes two markets. Propily serves UK residential sales and lettings agencies. Five terms (commercial real estate accounting software, real estate management accounting software, accounting software for real estate company, commercial real estate property management software, real estate investment management software) are searched by commercial landlords, investors and finance teams, mostly in the US. Ranking for them would bring visitors who cannot buy Propily, raise bounce and blur the homepage's topical signal. They are off the homepage; two are parked for later supporting content.
+"Real estate" is US phrasing, but it still has UK use. Capterra UK files the category as Real Estate CRM Software, and UK comparison articles use "real estate CRM" interchangeably with "estate agent CRM" (Rex, 2026). The copy leads with UK terms and uses "real estate CRM" as a secondary variant where it reads naturally.
+"Best ..." keywords need a comparison page, not the homepage. People searching "best crm for real estate agents" expect a ranked list, and the UK results for that intent are comparison articles. A homepage will not win it; a dedicated UK comparison guide can.
+No search volume data yet. Semrush and Ahrefs are not connected, so priorities here rest on search intent and the current UK results pages, not measured volumes. Confidence: high on intent fit, medium on ranking order. Connecting either tool would let me validate volume and difficulty before you commit.
+Before go-live: confirm the eight items in the fact-check register at the end. Security and data protection wording needs Sajmon's review. The copy names no NexCell people or entities, since Propily now stands as its own company.
+Keyword strategy
+The homepage targets one head term, "estate agency CRM", with UK lettings and AI terms as secondaries; comparison and accounting terms go to other pages. "Yours" marks terms from your list; "Added" marks UK equivalents I recommend validating with volume data.
+Keyword
+Source
+Search intent
+Where it goes
+estate agency CRM / estate agent CRM
+Added
+Commercial: UK agencies shortlisting software
+Homepage primary: title tag, H1 variant, meta, first paragraph
+AI CRM for estate agents
+Added
+Commercial: buyers looking for AI-led tools
+Homepage: H1 and hero subheading
+letting agent software
+Added
+Commercial: lettings and property managers
+Homepage: Lettings feature card, portals; future Lettings page
+property management software (UK lettings)
+Added
+Commercial, mixed with landlords
+Homepage: Lettings card, landlord portal; future page
+crm for real estate agents
+Yours
+Commercial
+Homepage: features intro H2
+crm software for real estate
+Yours
+Commercial
+Homepage: FAQ question
+real estate crm systems
+Yours
+Commercial, research stage
+Homepage: FAQ answer, once
+cloud based real estate management software
+Yours
+Commercial
+Homepage: Security section ("cloud-based")
+software for real estate management
+Yours
+Broad, mixed
+Homepage: final CTA body copy, once
+AI receptionist for estate agents
+Added
+Commercial: competitive, many standalone vendors
+Homepage: AI receptionist H2; future dedicated page
+landlord portal / tenant portal software
+Added
+Commercial, lettings
+Homepage: portal H2s
+best crm for real estate agents
+Yours
+Comparison
+New page: "Best estate agent CRM in the UK" guide
+best crm for real estate
+Yours
+Comparison
+Same comparison guide
+best real estate crm software
+Yours
+Comparison
+Same comparison guide
+best real estate crm
+Yours
+Comparison
+Same comparison guide
+best real estate management software
+Yours
+Comparison
+Same guide, property management section
+real estate management accounting software
+Yours
+Finance teams, mostly US
+Parked: possible "rent and arrears tracking" page, reworded to UK lettings terms
+accounting software for real estate company
+Yours
+Finance teams, mostly US
+Parked: same as above
+commercial real estate accounting software
+Yours
+Commercial property finance
+Drop: wrong market
+commercial real estate property management software
+Yours
+Commercial property managers
+Drop: wrong market
+real estate investment management software
+Yours
+Investors and fund managers
+Drop: wrong market
+Density rule for writers: the head term appears in the title, H1 region, meta and first 100 words, then synonyms carry the rest. No exact-match term should appear more than twice in body copy.
+Content gaps and opportunities
+Propily's strongest angle is not "we have AI": several UK CRMs now ship AI call handling. It is that the receptionist, the CRM and the assistant work on the same records, so nothing is re-keyed. The homepage should argue that, and nothing it cannot prove.
+Gap
+What the market does
+What Propily should do
+AI is no longer a differentiator on its own
+Street.co.uk and Apex27 ship AI call handling; standalone vendors such as AInora bolt onto other CRMs
+Sell native integration: calls and WhatsApp messages become leads, viewings and tasks in the same system. Never claim "first" or "only"
+Social proof
+Incumbents lead with scale, e.g. Rex's 2,500+ agencies and MRI's 200+ agencies
+Propily has no publishable figures yet. Use product specificity and a demo instead; start collecting a named case study from the first live agency. Do not invent numbers
+Renters' Rights Act
+Phase 1 has been in force since 1 May 2026; the PRS database and Ombudsman are expected later (GOV.UK roadmap)
+Strong topic for a guide page. Mention it on the homepage only once Sajmon confirms which product workflows support it
+Multi-branch agencies
+Most homepages talk about agents, rarely about branches
+Propily routes enquiries to the branch that holds the property and gives owners a cross-branch view. Use it as a secondary angle for multi-branch independents
+WhatsApp
+Few CRM homepages name it
+Name WhatsApp as a channel the receptionist handles, since applicants already use it
+AI search visibility
+Competitor pages rarely open with a one-sentence definition
+Repeat one consistent entity sentence (hero, FAQ, footer, schema) so AI answers describe Propily the same way
+Pages to build after the homepage, in order: AI receptionist; Lettings and property management; Landlord and tenant portals; UK estate agent CRM comparison guide; Renters' Rights Act guide; Integrations; Security.
+Metadata and hero
+The H1 leads with the head term and "AI-powered"; the subheading proves it with four concrete jobs Propily does.
+Title tag (55 characters): Propily | AI-Powered CRM for UK Estate & Letting Agents
+Meta description (149 characters): Propily is an AI-powered CRM for UK estate and letting agents. Capture every enquiry, book viewings and run lettings and compliance from one platform.
+Eyebrow: AI-powered estate agency CRM
+H1: The AI-powered estate agency CRM for sales and lettings
+Subheading: Propily answers calls and WhatsApp messages, books viewings for the right branch, and keeps tenancies, compliance and reporting in one place. Your team spends its time on valuations, instructions and landlords, not admin.
+Primary CTA: Book a demo
+Secondary CTA: See how it works (anchors to the features section)
+Supporting line under the CTAs: Built for UK estate and letting agencies. Onboarded and set up with you, not left to a self-serve trial.
+Entity sentence (reuse verbatim in the FAQ, footer and Organization schema): Propily is an AI-powered CRM and management platform for UK estate and letting agencies, combining an AI receptionist, an in-app AI assistant called Trinity, and tools for leads, viewings, lettings, compliance, finance and reporting.
+Hero visual brief: one product frame showing a WhatsApp enquiry turning into a booked viewing on the branch calendar. Show the product working, not an abstract AI graphic.
+Runner-up H1: "Every enquiry answered. Every tenancy in order." It is more memorable but carries no searchable term, so it works better as the final CTA headline.
+Why "Book a demo" and not "Start free trial": onboarding is sales-led, with accounts provisioned by the team. A trial CTA would promise something the product does not offer.
+Features section
+Each card leads with the outcome, then names the mechanism, so it reads as proof rather than promise. Two titles need a decision: see the notes under cards 4 and 5.
+Section H2: One CRM for estate and letting agents, from first enquiry to signed tenancy
+Intro: Most CRMs for real estate agents store information and wait for someone to act on it. Propily acts on it: capturing enquiries, booking viewings, chasing paperwork and surfacing what needs attention next.
+Intelligent Lead Capture
+Every enquiry lands in one pipeline, whether it arrives by phone, WhatsApp, your website or the property portals. Propily scores each lead for fit and engagement, routes it to the branch that covers the postcode and matches it to suitable properties. Leads that go quiet are flagged before they go cold.
+Smart Viewing Coordination
+Viewings are booked against the branch that holds the property, so the right office always owns the appointment. Branch managers assign negotiators from a single board, agents see their own day, and owners see every branch at once. Reschedules and cancellations update the calendar and the applicant together.
+Seamless Lettings & Compliance
+Take each tenancy from offer to move-in with referencing, ID and Right to Rent checks, and e-signed agreements tracked in one place. A readiness checklist shows what is outstanding before keys change hands. Certificates, inspections, key sets and repairs stay attached to the property, with a full timeline for every tenancy.
+Automated Finance & Accounting
+See rent, arrears and transactions against every tenancy and landlord without switching systems. Propily records finance activity, flags arrears early and prepares the figures your team needs for landlord reporting and HMRC returns. It works alongside your client account rather than holding client money itself.
+Recommendation: retitle this card Finance & Rent Tracking. "Accounting" implies client accounting, which Propily does not do, and that mismatch will surface in demos. Keep the current title only if Margarita and the product team confirm a full accounting module.
+Two-Way Landlord & Tenant Portals
+Give landlords and tenants their own secure view of the tenancy. Landlords follow compliance, maintenance and documents for their properties; tenants report repairs and find their paperwork without calling the office. Updates in either portal flow straight into Propily, so your team always works from the same record.
+Note: "two-way" must mean portal actions write back into the CRM. If either portal is read-only today, drop "Two-Way" from the title.
+Real-Time Reporting & Market Insights
+Track your pipeline, lead sources, viewing volumes and conversion by branch and by negotiator as activity happens. Market insight sits alongside your own numbers, so pricing and valuation conversations start from evidence. Ask Trinity a question in plain English and get the answer as a report.
+AI receptionist section
+Position the receptionist as part of the CRM, not a bolt-on: it books into the same calendar and writes to the same records your team uses.
+Eyebrow: AI receptionist
+H2: An AI receptionist for estate agents that books, not just answers
+Body: Calls and WhatsApp messages are answered in natural conversation, at any hour your office is closed or busy. Propily's AI receptionist qualifies the caller, finds matching properties, books the viewing with the branch that holds the listing and logs the whole conversation against the contact. Your team arrives to booked appointments, not a list of missed calls.
+Capability points:
+• Viewings booked to the right branch. Each booking is assigned to the branch that holds the property, ready for the branch manager to allocate a negotiator.
+• Valuations and sellers handled. Anyone looking to sell or get a valuation is offered an in-office appointment at one of their nearest branches, chosen by postcode.
+• No dead ends. If nothing in your stock fits, the caller is offered a meeting with your team rather than a goodbye.
+• Your diary stays yours. The receptionist only changes bookings it created itself, never one your team made.
+• Every word on record. Transcripts and summaries are saved to the contact, so the next conversation starts with context.
+CTA: Book a demo to hear it handle a call
+Confirm before publishing: the hours it runs (24/7 or out-of-hours and overflow only), whether agencies keep their existing numbers through call forwarding, and whether urgent calls can be passed to a person.
+Trinity section
+Trinity is the clearest proof that Propily is AI-native: it does work inside the CRM, not just answer questions about it. Show it with real prompts.
+Eyebrow: Meet Trinity
+H2: Trinity, the AI assistant built into your CRM
+Body: Ask Trinity what you would ask your best administrator. It searches across leads, contacts, properties and tenancies, tells you which applicants need chasing, and turns a question into a report. Then it acts: booking and rescheduling viewings, creating tasks, drafting emails, alerting a colleague and setting up automations, all inside the records your team already uses.
+Example prompts (show as chips or a short animated sequence):
+• "Which applicants haven't heard from us in two weeks?"
+• "Rank this week's new leads for the Islington branch."
+• "Book a second viewing for the Patel family on Thursday afternoon."
+• "Which tenancies are missing referencing or a signed agreement?"
+• "Show arrears across my managed portfolio."
+Supporting line: Trinity remembers how you like to work, so the more your team uses it, the less you need to explain.
+CTA: See Trinity in a demo
+Confirm before publishing: whether Trinity asks for confirmation before sending emails or changing bookings (if yes, say so: it is a trust point), and whether Trinity is live in the mobile app or still in build.
+Landlord portal section
+Sell the portal to agents on fewer "just checking in" calls and stronger landlord retention; landlords are the reader's clients, not the reader.
+Eyebrow: Landlord portal
+H2: A landlord portal that answers questions before they become phone calls
+Body: Give every landlord a clear, secure view of their portfolio. They can see tenancy status, compliance certificates and renewal dates, maintenance progress and key documents for each property, kept current by the same records your team works from. Fewer chasing calls for your office, and a service landlords can see is being delivered.
+Points:
+• Compliance at a glance. Certificate status and upcoming expiries for each property.
+• Maintenance in the open. Every repair from report to resolution, without a phone call.
+• Documents in one place. Tenancy agreements, certificates and inspection reports, ready when they need them.
+• Financial visibility. Rent received and arrears for each tenancy.
+Confirm before publishing: whether landlords can approve repair quotes in the portal, whether financial figures and statements are shown, and whether landlords get a plain-English property summary. Remove any point the portal does not yet support.
+Tenant portal section
+Frame the tenant portal around speed and fewer inbound calls; agents buy it to protect their team's time and their landlords' properties.
+Eyebrow: Tenant portal
+H2: A tenant portal that gets repairs reported properly, first time
+Body: Tenants report maintenance issues, follow progress and find their tenancy documents in one place, at any time. Each report becomes a maintenance ticket in Propily with the property, tenancy and landlord already attached, so your team can arrange the repair instead of chasing details.
+Points:
+• Repairs logged with context. Reports arrive as tickets linked to the right property and tenancy.
+• Progress without phone calls. Tenants can see where their repair has got to.
+• Paperwork on hand. Their agreement and property certificates, always available.
+• Clear communication. Updates from your team appear in one place, not across inboxes.
+Confirm before publishing: whether tenants can attach photos to repair reports, see visit appointments, view rent and payment history, and message the agency directly in the portal.
+Integrations section
+Group integrations by the job they do, and show a partner's name or logo only once that integration is live and the partner's brand rules allow it.
+Eyebrow: Integrations
+H2: Connected to the services your agency already depends on
+Body: Propily brings portal enquiries, identity checks, e-signatures and communication channels into one workflow, so your team stops copying data between systems. Checks and signatures are recorded against the right contact and tenancy automatically.
+Integration groups for the page (internal status column, not for publication):
+Group
+Homepage wording
+Known basis
+Status
+Property portals
+Enquiries from Rightmove, Zoopla and OnTheMarket arrive in your pipeline
+Lead intake specified Sept 2026; listing syndication in progress
+Confirm live before naming portals
+Messaging and calls
+WhatsApp and phone handled by the AI receptionist
+Core receptionist channels
+Live, confirm WhatsApp availability per agency
+Identity, AML and Right to Rent
+Run ID, AML and Right to Rent checks with your preferred provider
+Multiple providers integrated, chosen per agency
+Confirm which providers to name
+E-signature
+Send tenancy agreements and contracts for e-signature
+E-signature provider integrated
+Live: describe the capability, no logo needed
+Email and calendar
+Work from your existing email and calendar
+Email integration briefed; Google verification in progress
+Confirm before publishing
+AI assistants (MCP)
+Connect Propily to AI assistants through a secure MCP connection
+Propily MCP server exists with read and write scopes
+Strong AI-native proof point if it is offered to customers; confirm
+Closing line: Need something else connected? Tell us what your agency uses in your demo.
+Leave out: open banking rent feeds (direction agreed, not live) and Stripe (Propily's own billing, not an agency integration).
+Security section
+Keep this section to verifiable facts; no certification, uptime figure or encryption claim goes live until it is confirmed in writing. Sajmon reviews the final wording.
+Eyebrow: Security and data protection
+H2: Cloud-based, access-controlled and built for client data
+Body: Your agency holds sensitive information about applicants, landlords and tenants. Propily is cloud-based real estate management software designed so that data stays separate, access stays controlled and your obligations under UK GDPR are supported from day one.
+Points:
+• Your data, kept separate. Each agency's records are isolated from every other agency on the platform. We treat this as a condition of every release.
+• The right access for each role. Negotiators, branch managers and owners see what their role requires, branch by branch.
+• Enterprise-grade cloud hosting. Propily runs on Amazon Web Services infrastructure.
+• Data protection built into onboarding. Every agency signs a data processing agreement before going live.
+• Secure sign-in. Passwords are never stored in readable form.
+Confirm before publishing:
+• Whether all production data is hosted in the UK (AWS London region). If confirmed, add "Hosted in the UK" as the first point: it is a strong buying signal for UK agencies.
+• Encryption at rest and in transit, and multi-factor sign-in for users, before either is claimed.
+• Any certification (Cyber Essentials, ISO 27001). Claim none until held.
+• ICO registration status for the Propily entity.
+FAQs
+Each answer opens with a direct, self-contained sentence so search engines and AI assistants can quote it on its own. Mark up the section with FAQPage schema.
+H2: Questions agencies ask about Propily
+What is Propily?
+Propily is an AI-powered CRM and management platform for UK estate and letting agencies, combining an AI receptionist, an in-app AI assistant called Trinity, and tools for leads, viewings, lettings, compliance, finance and reporting. It replaces the separate systems most agencies use for each of those jobs.
+Who is Propily built for?
+Propily is built for UK residential sales and lettings agencies, from single offices to multi-branch independents. It handles branch-level routing, so enquiries and viewings go to the office that holds the property, and owners can see performance across every branch.
+How is Propily different from other real estate CRM systems?
+In Propily, the AI receptionist, the Trinity assistant and your team all work on the same records. A WhatsApp enquiry becomes a scored lead, a matched property and a booked viewing without anyone re-keying it. Many agencies today run AI call handling as a separate tool beside their CRM.
+Does the AI receptionist replace my team?
+No. The AI receptionist handles calls and messages when your team is busy or the office is closed, then hands over booked viewings, valuation appointments and full conversation notes. Your negotiators keep the work that needs judgement: valuations, negotiation and landlord relationships.
+Can Propily manage both sales and lettings?
+Yes. Propily covers sales from enquiry through offers to completion, and lettings from enquiry through referencing, Right to Rent checks, e-signed agreements, compliance, maintenance and rent tracking. Both sides share one contact record, so a buyer, tenant or landlord is never duplicated.
+Does Propily hold client money?
+No. Propily tracks rent, arrears and transactions for each tenancy and landlord, and works alongside your existing client account. Your agency keeps control of its own banking and client money arrangements.
+How do we move to Propily from our current CRM?
+Our team sets Propily up with you rather than leaving you with a blank account. We configure your branches and users, import your data, train your team and can start with one branch before going live across the agency.
+How much does Propily cost?
+Every Propily plan includes the full platform. Plans differ by allowances such as users, branches and AI conversations, and we recommend the right plan after understanding your agency in a demo.
+Confirm before publishing: the pricing answer with Margarita; which CRMs you can import from (name them in the migration answer if confirmed); and whether the single-branch soft launch is offered to every agency.
+Final CTA section
+Close on the outcome and one action; no second offer competing with the demo.
+H2: Every enquiry answered. Every tenancy in order.
+Body: See how Propily replaces a patchwork of software for real estate management with one AI-powered platform built for UK estate and letting agencies. We will walk through your agency's workflow, from first call to signed tenancy.
+Primary CTA: Book a demo
+Secondary link: Talk to our team
+Microcopy under the button: 30-minute demo, tailored to your agency.
+Confirm before publishing: the demo length, and whether "Talk to our team" routes to a phone line, an email address or the same form.
+Fact-check register
+Eight claims need a named owner's sign-off before go-live; anything unconfirmed is cut, not softened.
+#
+Claim to confirm
+Where it appears
+Owner
+1
+Rightmove, Zoopla and OnTheMarket enquiries flow into Propily today, and the portals may be named
+Lead capture card, Integrations
+Tanvir (status); Sajmon (use of partner names)
+2
+Portal scope: write-back ("two-way"), repair approvals, photos, financial view, messaging
+Features card 5, both portal sections
+Tanvir
+3
+Finance scope: arrears flags, landlord reporting, HMRC return figures; card title
+Features card 4, FAQ
+Tanvir; Margarita
+4
+Receptionist hours, keeping existing numbers, handover to a person
+AI receptionist section
+Tanvir
+5
+Trinity confirms before acting; Trinity live in the mobile app
+Trinity section
+Tanvir
+6
+UK hosting, encryption, MFA, certifications, ICO registration
+Security section
+Tanvir (facts); Sajmon (wording)
+7
+Pricing answer, import sources, single-branch start, 30-minute demo
+FAQs, final CTA
+Margarita
+8
+Lead scoring live, reporting is real-time, source of market insight data, customer MCP access
+Features cards 1 and 6, Integrations
+Tanvir
+Renters' Rights Act support is deliberately absent from the homepage until Sajmon confirms which workflows support it.
+Technical SEO and AI search notes
+Move the AI receptionist and Trinity above the feature grid: they are the differentiator, and the six cards are what every competitor also lists.
+Recommended section order:
+1.  Hero (H1)
+2.  AI receptionist (H2)
+3.  Trinity (H2)
+4.  Features, six cards (H2, cards as H3)
+5.  Landlord portal (H2)
+6.  Tenant portal (H2)
+7.  Integrations (H2)
+8.  Security (H2)
+9.  FAQs (H2, questions as H3)
+10.  Final CTA (H2)
+Runner-up order: features first, as the page is built today. It lost because six cards that read like any CRM arrive before the reason to choose Propily.
+Structured data:
+• Organization: name, URL, logo and the entity sentence as description.
+• SoftwareApplication: applicationCategory BusinessApplication, operatingSystem Web. Add no rating or price until real reviews exist and Margarita approves pricing.
+• FAQPage for the FAQ section, with answers matching the visible text exactly.
+On-page:
+• One H1 only; no section headings styled as H1.
+• Set the language to en-GB and use UK spelling throughout.
+• Image alt text describes what the screen shows, e.g. "Viewing booked on a branch calendar in Propily".
+• Link each section to its future page (receptionist, lettings, portals, integrations, security) as those pages go live.
+• Keep product names consistent: Propily, Trinity, AI receptionist. No variants.
+• Confirm the canonical domain before launch; every schema URL and internal link depends on it.
+AI search visibility:
+• Use the entity sentence verbatim in the hero area, the first FAQ answer, the footer and Organization schema.
+• Keep FAQ answers self-contained, with the direct answer in the first sentence.
+• Earn third-party mentions (Capterra UK, G2, trade press such as The Negotiator) once the first agencies are live: AI answers lean on sources beyond your own site.

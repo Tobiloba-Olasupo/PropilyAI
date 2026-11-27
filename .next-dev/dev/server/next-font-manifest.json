@@ -1,0 +1,47 @@
+{
+  "app": {
+    "[project]/src/app/about/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/ai-receptionist/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/automated-finance/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/intelligent-lead-capture/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/lettings-compliance/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/reporting-market-insights/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/trinity-ai/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/two-way-portals/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ],
+    "[project]/src/app/viewing-coordination/page": [
+      "static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2",
+      "static/media/0bfc5c1f7b4b3389-s.p.0-7sft5cv-_pn.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
